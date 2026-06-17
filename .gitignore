@@ -16,6 +16,14 @@ frontend/dist/
 frontend/.eslintcache
 frontend/*.local
 
+# Environment files (never commit secrets)
+frontend/.env.local
+frontend/.env.production
+frontend/.env.development
+.env.local
+.env
+
+
 # Logs
 *.log
 logs/
