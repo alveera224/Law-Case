@@ -1,0 +1,32 @@
+# Root .gitignore for Law Case Management project
+
+# Maven ignores
+demo/target/
+demo/.mvn/
+demo/mvnw
+demo/mvnw.cmd
+demo/.classpath
+demo/.project
+demo/.settings/
+demo/*.tmp
+
+# Node ignores
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+frontend/*.local
+
+# Logs
+*.log
+logs/
+.system_generated/
+uploads/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
